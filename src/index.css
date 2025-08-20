@@ -1,0 +1,14 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* STYLE: Use the clean, solid background color */
+    @apply bg-background text-text-primary;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .btn-primary { @apply w-full bg-primary text-white font-bold py-3 px-4 rounded-md hover:bg-primary-hover; }
+}
